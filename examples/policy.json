@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "ip": "192.0.2.10",
+      "protocol": "tcp",
+      "port": 443,
+      "reason": "documentation example"
+    }
+  ]
+}
